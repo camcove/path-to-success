@@ -213,3 +213,38 @@ body p {
     background-color: var(--purple);
     padding: 1em;
 }
+
+#prices h3 {
+    padding: .5em 0;
+}
+
+#prices table {
+    tab-size: 225px;
+    margin: 0 auto;
+    text-align: center;
+    background: var(--yellow);
+    border-spacing: 0.2em; /* adds space between cells */
+    border-collapse: separate; /* need this for border-spacing to work properly*/
+}
+
+#prices th {
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 1em;
+}
+
+#prices td {
+    padding: 1em;
+    background: var(--white);
+}
+
+/*take the first step today section styles*/
+#firststep {
+    background-color: var(--pink);
+    padding: 1em;
+    text-align: centerleft;
+}
+
+#firststep p {
+    color: var(--white);
+}
