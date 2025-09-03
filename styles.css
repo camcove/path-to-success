@@ -68,7 +68,7 @@ table {
 
 /* GLOBAL STYLES (mobile first/small) */
 
-/*global heading styles*/
+/*heading styles*/
 h1 {
     font-size: 3em;
 }
@@ -115,7 +115,7 @@ header .menu {
     text-align: center;
 }
 
-.menu h2 {
+header .menu > h2 {
     font-family: var(--body-font);
     font-weight: bold;
     font-style: italic;
@@ -136,8 +136,17 @@ nav ul li {
     padding: 1em;
 }
 
-nav ul li a { /*removes underline from nav links*/
-    text-decoration: none;
+nav > ul > li > a { /*removes underline from nav links*/
+    text-decoration: none; 
+}
+
+a[href^="#"] {
+    text-decoration: none; 
+} 
+
+nav ul li a:hover, nav ul li a:focus {
+    text-shadow: var(--yellow) 1px 1px 2px;
+    color: var(--pink);
 }
 
 /*body styles*/
@@ -153,15 +162,18 @@ body p {
     color: var(--dark-gray);
 }
 
-
 /*services section styles*/
 #services {
     background-color: var(--purple);
     padding: 1em;
 }
 
-#services h3 {
-    padding: .5em 0 0 0;
+#services h3:first-of-type { 
+    padding-top: .5em; 
+}
+
+#services h3 + .service-category {
+  margin-top: 1em;
 }
 
 .service-category {
@@ -202,7 +214,7 @@ body p {
     font-size: 1em;
 }
 
-    /* Individual colors for each box */
+    /* Individual colors for each rectangle */
 #chooseus ul li:nth-child(1) { background-color: var(--teal);}
 #chooseus ul li:nth-child(2) { background-color: var(--lavender);}
 #chooseus ul li:nth-child(3) { background-color: var(--yellow);}
@@ -218,24 +230,24 @@ body p {
     padding: .5em 0;
 }
 
-#prices table {
-    tab-size: 225px;
-    margin: 0 auto;
-    text-align: center;
-    background: var(--yellow);
-    border-spacing: 0.2em; /* adds space between cells */
-    border-collapse: separate; /* need this for border-spacing to work properly*/
+#prices h3 + table {                                   
+  tab-size: 225px;
+  margin: 0 auto;
+  text-align: center;
+  background: var(--yellow);
+  border-spacing: .2em;
+  border-collapse: separate;
 }
 
-#prices th {
+#prices h3 + table th { 
     text-transform: uppercase;
     font-weight: bold;
     padding: 1em;
 }
 
-#prices td {
+#prices h3 + table td { 
     padding: 1em;
-    background: var(--white);
+    background: var(--white); 
 }
 
 /*take the first step today section styles*/
@@ -262,6 +274,11 @@ body p {
     display: block;
     margin: .5em auto 0 auto;
     box-shadow: 3px 5px 5px rgb(0, 0, 0);
+}
+
+#firststep a:hover { /*button effect that shifts button upwards */
+    box-shadow: 5px 7px 10px rgba(0,0,0,0.4);
+    transform: translateY(-2px);
 }
 
 /*footer styles*/
