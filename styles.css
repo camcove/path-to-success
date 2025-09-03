@@ -115,7 +115,7 @@ header .menu {
     text-align: center;
 }
 
-nav h2 {
+.menu h2 {
     font-family: var(--body-font);
     font-weight: bold;
     font-style: italic;
