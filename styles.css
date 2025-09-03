@@ -253,7 +253,7 @@ body p {
     background-color: var(--white);
     color: var(--dark-gray);
     font-weight: bold;
-    padding: 1em 2em;
+    padding: 1.5em 2em;
     width: 75%;
     border-radius: .75em;
     text-decoration: none;
