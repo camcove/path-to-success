@@ -169,5 +169,47 @@ body p {
     margin: 1em .25em;
     padding: 1em;
     border-radius: 1em;
+}
 
+/*why choose us section styles*/
+#chooseus {
+    background-color: var(--pink);
+    padding: 1em;
+}
+
+#chooseus h2 {
+    padding: 0;
+    padding-bottom: .5em;
+}
+
+#chooseus ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+}
+
+#chooseus ul li {
+    border-radius: 1em;
+    padding: 2em 2em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 50px;
+    min-width: 125px;
+    font-size: 1em;
+}
+
+    /* Individual colors for each box */
+#chooseus ul li:nth-child(1) { background-color: var(--teal);}
+#chooseus ul li:nth-child(2) { background-color: var(--lavender);}
+#chooseus ul li:nth-child(3) { background-color: var(--yellow);}
+#chooseus ul li:nth-child(4) { background-color: var(--white);}
+
+/*prices section styles*/
+#prices {
+    background-color: var(--purple);
+    padding: 1em;
 }
