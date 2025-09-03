@@ -242,9 +242,38 @@ body p {
 #firststep {
     background-color: var(--pink);
     padding: 1em;
-    text-align: centerleft;
 }
 
 #firststep p {
     color: var(--white);
+    padding: .5em 0;
+}
+
+#firststep a { /* styling the SCHEDULE NOW button */
+    background-color: var(--white);
+    color: var(--dark-gray);
+    font-weight: bold;
+    padding: 1em 2em;
+    width: 75%;
+    border-radius: .75em;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-align: center;
+    display: block;
+    margin: .5em auto 0 auto;
+    box-shadow: 3px 5px 5px rgb(0, 0, 0);
+}
+
+/*footer styles*/
+footer {
+    background-color: var(--purple);
+    padding: 1em;
+    text-align: center;
+}
+
+footer p, footer a {
+    color: var(--white);
+    font-size: .85em;
+    display: inline-block;
+    padding: 2.5em;
 }
