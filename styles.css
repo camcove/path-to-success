@@ -67,6 +67,8 @@ table {
 }
 
 /* GLOBAL STYLES (mobile first/small) */
+
+/*global heading styles*/
 h1 {
     font-size: 3em;
 }
@@ -80,20 +82,10 @@ h1, h2 {
     color: var(--white);
 }
 
-nav h2 {
-    font-family: var(--body-font);
-    font-weight: bold;
-    font-style: italic;
-    font-size: 1.5em;
-    color: var(--dark-gray);
-    text-transform: uppercase;
- 
-}
-
-nav ul {
-    text-transform: uppercase;
-    color: var(--purple);
-    font-weight: bold;
+header .title {
+    background-color: var(--purple);
+    padding: 2em;
+    text-align: center;
 }
 
 .title h3 {
@@ -110,9 +102,45 @@ h3 {
 }
 
 h4 {
+    color: var(--purple);
+    font-weight: bold;
     font-size: 1.15em;
+    padding: .75em 0;
 }
 
+/*menu section and navigation styles*/
+header .menu {
+    background-color: var(--yellow);
+    padding: 1em;
+    text-align: center;
+}
+
+nav h2 {
+    font-family: var(--body-font);
+    font-weight: bold;
+    font-style: italic;
+    font-size: 1.5em;
+    color: var(--dark-gray);
+    text-transform: uppercase;
+}
+
+nav ul {
+    text-transform: uppercase;
+    color: var(--purple);
+    font-weight: bold;
+}
+
+nav ul li { 
+    background-color: var(--white);
+    margin: .5em; 
+    padding: 1em;
+}
+
+nav ul li a { /*removes underline from nav links*/
+    text-decoration: none;
+}
+
+/*body styles*/
 body {
     background-color: var(--lavender);
     font-family: var(--body-font);
@@ -120,23 +148,26 @@ body {
     margin: 0 auto;
 }
 
-header .title {
+body p {
+    line-height: 1.5em;
+    color: var(--dark-gray);
+}
+
+
+/*services section styles*/
+#services {
     background-color: var(--purple);
-    padding: 2em;
-    text-align: center;
-}
-
-header .menu {
-    background-color: var(--yellow);
     padding: 1em;
-    text-align: center;
 }
 
-nav ul li {
+#services h3 {
+    padding: .5em 0;
+}
+
+.service-category {
     background-color: var(--white);
-    text-decoration: none;
-    color: inherit;
-    margin: 0.5em 0;
+    margin: 1em .25em;
     padding: 1em;
-    border-radius: 0px;
+    border-radius: 1em;
+
 }
